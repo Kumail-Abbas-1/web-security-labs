@@ -13,10 +13,12 @@ scripts here are written by me.
 - `portswigger/`: PortSwigger Web Security Academy labs, grouped by topic.
   Each lab folder has a script and a short README explaining the approach.
 
+
 ## Progress
 
-| Platform | Topic | Status | Notes |
-|---|---|---|---|
-| PortSwigger | SQL injection | In progress | UNION attack, blind time-based (PostgreSQL) |
-| PortSwigger | XSS | Planned | |
-| PortSwigger | Access control | Planned | |
+Scripts and write-ups below are for labs where I wrote an automated payload.
+I've also manually solved additional labs via Burp Suite that aren't listed here.
+
+| Platform | Topic | Scripted labs |
+|---|---|---|
+| PortSwigger | SQL injection | Boolean-based, error-based (Oracle), time-based info retrieval (PostgreSQL) |
